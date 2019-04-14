@@ -1,6 +1,6 @@
 # 0.60
 
-** Currently pre-RC**
+**Currently Pre-RC**
 
 _Pre-RC > Building RC > RC Soaking > Stable Release_
 
