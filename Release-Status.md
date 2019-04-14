@@ -11,3 +11,4 @@ _Future dates are speculative for internal planning purposes and are subject to 
 
 - Dependency autolinking via CLI v2.0
 - Lean core: removal of Geolocation and WebView
+- Ready for the future with AndroidX
