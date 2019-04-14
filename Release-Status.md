@@ -1,8 +1,8 @@
 # 0.60
 
-**Currently Pre-RC**
+**Currently Scoping (pre RC)**
 
-Pre-RC → Building RC → RC Soaking → Stable Release
+Scoping → Building → Soaking → Release
 
 | Event    | Date ([AoE](https://en.wikipedia.org/wiki/Anywhere_on_Earth)) |
 | -------- | ------------------------------------------------------------- |
