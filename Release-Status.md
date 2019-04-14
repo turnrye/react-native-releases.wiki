@@ -1,11 +1,11 @@
 # 0.60
 
-|--------+-------------------|
-| RC.1   | 2019-04-15        |
-| Stable | 2019-04-25        |
-|--------+-------------------|
+| Event    | Date ([AoE](https://en.wikipedia.org/wiki/Anywhere_on_Earth)) |
+| -------- | ------------------------------------------------------------- |
+| RC.1     | 2019-04-15                                                    |
+| Stable   | 2019-04-25                                                    |
 
-_Future dates are speculative and for internal planning purposes; they are subject to change._
+_Future dates are speculative and for internal planning purposes; they are subject to change.._
 
 ## Key Features
 
