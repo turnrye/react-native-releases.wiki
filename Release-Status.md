@@ -2,7 +2,7 @@
 
 **Currently Pre-RC**
 
-_Pre-RC > Building RC > RC Soaking > Stable Release_
+Pre-RC → Building RC → RC Soaking → Stable Release
 
 | Event    | Date ([AoE](https://en.wikipedia.org/wiki/Anywhere_on_Earth)) |
 | -------- | ------------------------------------------------------------- |
