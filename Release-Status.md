@@ -1,5 +1,9 @@
 # 0.60
 
+** Currently pre-RC**
+
+_Pre-RC > Building RC > RC Soaking > Stable Release_
+
 | Event    | Date ([AoE](https://en.wikipedia.org/wiki/Anywhere_on_Earth)) |
 | -------- | ------------------------------------------------------------- |
 | RC.1     | 2019-04-15                                                    |
