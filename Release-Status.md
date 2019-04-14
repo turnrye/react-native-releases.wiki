@@ -5,7 +5,7 @@
 | RC.1     | 2019-04-15                                                    |
 | Stable   | 2019-04-25                                                    |
 
-_Future dates are speculative and for internal planning purposes; they are subject to change.._
+_Future dates are speculative for internal planning purposes and are subject to change._
 
 ## Key Features
 
